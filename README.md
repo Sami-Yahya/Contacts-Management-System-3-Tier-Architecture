@@ -69,12 +69,60 @@ This demonstrates the flexibility and reusability of the 3-Tier Architecture.
 
 Each contact contains the following information:
 
-- Full Name
-- Date of Birth
+- First Name
+- Last Name
 - Email
 - Phone Number
+- Date of Birth
 - Address
 - Image Path
+- CountryID
+
+## 📁 Project Structure
+
+The repository is organized into two independent applications that share the same Business Logic Layer and Data Access Layer.
+
+```text
+Contacts-Management-System/
+│
+├── Database/
+│   └── ContactsDB.bak
+│
+├── BusinessLayer/
+│
+├── DataAccessLayer/
+│
+├── Console/
+│   └── ContactsSolution.sln
+│
+├── WinForms/
+│   └── ContactsWinFormSolution.sln
+│
+├── README.md
+```
+
+## 🗄️ Database Setup
+
+A SQL Server database backup file (`.bak`) is included in the repository.
+
+To set up the database:
+
+1. Open SQL Server Management Studio (SSMS).
+2. Right-click **Databases** and select **Restore Database**.
+3. Select **Device** as the backup source.
+4. Browse and select the included `.bak` file.
+5. Complete the restore process.
+
+## 🚀 How to Run
+
+1. Restore the database using the provided backup file.
+2. Open the desired application solution:
+   - `ContactsSolution.sln` for the Console Application.
+   - `ContactsWinFormSolution.sln` for the Windows Forms Application.
+3. Make sure the SQL Server connection string is configured correctly in the application settings.
+4. Build and run the application.
+
+**Note:** Both applications use the same Business Logic Layer and Data Access Layer, so their project references must remain correctly configured.
 
 ## ⚙️ Technologies Used
 
@@ -106,6 +154,10 @@ One of the most important aspects of this project is demonstrating that the same
 By reusing these layers, I was able to move from a Console Application to a Windows Forms Application without changing the underlying business or data access code.
 
 **The core logic remains the same; only the way users interact with the application changes.**
+
+## 🎥 Demo Video
+
+A demonstration video of the project is available on LinkedIn: [View post]()
 
 ---
 
