@@ -86,7 +86,7 @@ The repository is organized into two independent applications that share the sam
 Contacts-Management-System/
 │
 ├── Database/
-│   └── ContactsDB.bak
+│   └── Contacts_DB.bak
 │
 ├── BusinessLayer/
 │
