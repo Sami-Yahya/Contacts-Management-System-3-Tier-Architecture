@@ -157,7 +157,7 @@ By reusing these layers, I was able to move from a Console Application to a Wind
 
 ## 🎥 Demo Video
 
-A demonstration video of the project is available on LinkedIn: [View post]()
+A demonstration video of the project is available on LinkedIn: [View post](https://lnkd.in/p/dv6E89GC)
 
 ---
 
